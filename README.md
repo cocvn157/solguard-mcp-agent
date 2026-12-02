@@ -4,7 +4,7 @@ Built from scratch starting **December 2, 2026** for the Superteam Earn *"Long T
 
 - **Live Web Observability Console:** https://cocvn157.github.io/solguard-mcp-agent/
 - **GitHub Repository:** https://github.com/cocvn157/solguard-mcp-agent
-- **Demo Video (`1280×720` HD):** Included on the `media` branch (`solguard-mcp-demo.mp4`, CDN link updated below)
+- **Demo Video (`1280×720` HD, `44.0s`, `2.16 MB`):** [Watch / Download `solguard-mcp-demo.mp4`](https://cdn.jsdelivr.net/gh/cocvn157/solguard-mcp-agent@256aad3406490b44cbd7bbf09147b6dd7f72afdb/solguard-mcp-demo.mp4) (`media` branch)
 
 **SolGuard MCP** prevents autonomous AI trading agents and LLM MCP clients from executing unsafe Solana long-tail swaps or prompt-injected trades. Every trade proposal passes through a deterministic **7-invariant fail-closed policy gate**, gets stamped with a SHA-256 `policyDecisionHash`, and commits into a **cryptographically hash-chained audit ledger** before any simulated or devnet execution can proceed.
 

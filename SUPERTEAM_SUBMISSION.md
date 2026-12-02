@@ -9,8 +9,8 @@
 ## Quick 60-Second Prep Before Submitting on Superteam Earn
 
 1. **Upload Demo Video (`<= 3 min` link required by Superteam Earn):**
-   - Local HD file ready: `C:\Users\NITRO\.gemini\antigravity\scratch\solguard-mcp-agent\demo\solguard-mcp-demo.mp4`
-   - Direct CDN backup link: `<CDN_VIDEO_URL_AFTER_PUSH>`
+   - Local HD file ready: `C:\Users\NITRO\.gemini\antigravity\scratch\solguard-mcp-agent\demo\solguard-mcp-demo.mp4` (`1280×720`, `44.0s`, `2.16 MB`).
+   - Direct CDN backup link (`HTTP 200`): `https://cdn.jsdelivr.net/gh/cocvn157/solguard-mcp-agent@256aad3406490b44cbd7bbf09147b6dd7f72afdb/solguard-mcp-demo.mp4`
    - Upload `solguard-mcp-demo.mp4` to Loom (unlisted/public), YouTube Unlisted, or X, then paste that URL into Field #2 below.
 
 ---
